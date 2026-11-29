@@ -47,10 +47,10 @@
           "begin_web": "2026-09-01 15:27:35",
           "end_web": null,
           "web": true,
-          "sold": 412,
+          "sold": 414,
           "capacity": 428,
           "reserved": 0,
-          "available": 16,
+          "available": 14,
           "tickets": null,
           "price_categories": [
             {
@@ -149,7 +149,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5415/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5415/purchase?kanal=dxf",
-      "timestamp": "2026-11-29 09:03:46",
+      "timestamp": "2026-11-29 10:51:46",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
