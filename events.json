@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 43,
+    "total": 42,
     "page_size": "20",
     "page_number": 1,
     "pages": 3,
@@ -10,151 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005415,
-      "partner_id": 155,
-      "renter_id": 17,
-      "event_id": 5415,
-      "order_id": 3284,
-      "type": "Kon",
-      "type_text": "Konsert",
-      "type_id": 12,
-      "visibility": "visible",
-      "ticket_sale_type": "normal",
-      "ticket_sale_type_id": 0,
-      "production_reference": "3284",
-      "title": "Konsert med Gardemusikken",
-      "begin": "2026-11-29 18:00:00",
-      "end": "2026-11-29 19:30:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 17
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-11-29 08:00:00",
-        "end": "2026-11-29 22:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5415,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2026-09-01 15:27:35",
-          "end_web": null,
-          "web": true,
-          "sold": 414,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 14,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 541500010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            },
-            {
-              "id": 541500017,
-              "price_category_definition_id": 17,
-              "name": "Ledsager",
-              "price": 0
-            },
-            {
-              "id": 541500129,
-              "price_category_definition_id": 129,
-              "name": "Fribill. Garden",
-              "price": 0
-            },
-            {
-              "id": 541500138,
-              "price_category_definition_id": 138,
-              "name": "Ordinær",
-              "price": 30000
-            },
-            {
-              "id": 541500153,
-              "price_category_definition_id": 153,
-              "name": "UngINN",
-              "price": 15000
-            },
-            {
-              "id": 541500167,
-              "price_category_definition_id": 167,
-              "name": "Gruppepris, min. 10 stk",
-              "price": 27500
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 90095,
-        "short_reference": "kr28dy",
-        "reference": "3284",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-08-31T06:46:30.0000000",
-        "updated_at": "2026-09-01T08:24:21.0000000",
-        "title": "Res HMKG",
-        "slug": "res-hmkg",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 72625,
-            "language_id": 1,
-            "summary": "Gardemusikken kommer til Raufoss 29 november",
-            "body": "<p>Norges mest populære drill og musikkavdeling kommer til Fyrverkeriet kulturhus også i år. Årets konsert er den 34. i rekken, bare avbrutt av pandemi og noen år på 1980 /90- tallet.</p>\n<p> </p>\n<p>På Raufoss får gardemusikken god mottagelse blant det kresne korpspublikum i regionen. Hver gang med stående applaus og full konsertsal i Fyrverkeriet kulturhus. Dirigenter som har gjestet Raufoss siden første gang er Rolf Nøddelund, Ivar Andresen, Kjell Martinsen, Eldar Nilsen og Bjørn Bogetvedt, alle musikkmajorer.</p>\n<p>Gardemusikken er 3. gardekompani sin musikktropp. De er igjen klar til glede publikum med sitt ferske program, under kyndig ledelse av deres dirigent musikkmajor Sverre Stakston Olsrud. Gardemusikken består egentlig av to korps; en symfonisk janitsjarbesetning på omtrent 55 soldater, og et seremonielt signalkorps med signaltrommer og hornblåsere. I skrivende stund er hele kontingenten 2025/2026 ( musikk &amp; drill ) akkurat ferdig med sin Norgesturné med konserter og drilloppvisning. Musikerne som besøker Raufoss og Fyrverkeriet kulturhus den 29. november, starter sin tjenestetid i oktober og er derfor på Raufoss for å gjennomføre ett av sine første oppdrag for 2026/27- sesongen.</p>\n<p>Våre populære musikk og drillgardister er invitert til å delta i Edinburgh Military Tattoo 2027. Arrangørene setter stor pris på den norske gardens representanter til dette verdenskjente arrangementet på Edinburgh Castle i juli/august 2027.</p>\n<p>Men før det besøker de nyslåtte gardemusikerne Raufoss for en konsert i Fyrverkeri kulturhus.</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 221390,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/209333.png",
-            "sort_number": 9999,
-            "extension": "png",
-            "width": 5706,
-            "height": 3668,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 221555,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/209501.png",
-            "sort_number": 9999,
-            "extension": "png",
-            "width": 1411,
-            "height": 1874,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5415/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5415/purchase?kanal=dxf",
-      "timestamp": "2026-11-29 16:25:45",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
     {
       "id": 1550000005481,
       "partner_id": 155,
@@ -1803,6 +1658,121 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": "Reservert 28. oktober 2025 - Torhild\n\nBestilt av Tom Erik Støen Østli"
+    },
+    {
+      "id": 1550000005484,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5484,
+      "order_id": 3323,
+      "type": "20",
+      "type_text": "Annet",
+      "type_id": 52,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3323",
+      "title": "Avlogga",
+      "begin": "2026-12-21 18:00:00",
+      "end": "2026-12-21 19:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2026-12-21 18:00:00",
+        "end": "2026-12-21 19:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5484,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-26 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 548400010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 90227,
+        "short_reference": "cq8m2m",
+        "reference": "3323",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-09-02T08:05:20.0000000",
+        "updated_at": "2026-09-02T08:08:18.0000000",
+        "title": "Avlogga",
+        "slug": "avlogga",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 72727,
+            "language_id": 1,
+            "summary": "Sliter du med å legge fra deg telefonen? Ta grep på en enkel måte! Kom på biblioteket på mandagskveldene og finn på noe annet å gjøre. Du kan ta med deg noe å drive med, låne en bok å lese i, et spill å spille eller et ark å fargelegge. Kom alene eller med noen.\n\nDet blir enkel servering og dempet musikk.\n\nVelkommen!",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 221711,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/209675.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1414,
+            "height": 2000,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 221712,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/209676.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1920,
+            "height": 1080,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5484/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5484/purchase?kanal=dxf",
+      "timestamp": "2026-09-02 08:10:51",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
     }
   ]
 }
