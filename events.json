@@ -1,193 +1,15 @@
 {
   "meta": {
-    "total": 41,
+    "total": 39,
     "page_size": "20",
     "page_number": 1,
-    "pages": 3,
+    "pages": 2,
     "page_previous_url": null,
     "page_next_url": "https://public.dx.no/v1/partners/155/events?page=2&size=20",
     "from": 1,
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005248,
-      "partner_id": 155,
-      "renter_id": 19,
-      "event_id": 5248,
-      "order_id": 3116,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3116",
-      "title": "Vestre Toten barne- og ungdomsteater; Øvelse",
-      "begin": "2026-12-02 16:00:00",
-      "end": "2026-12-02 21:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 19
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-02 16:00:00",
-        "end": "2026-12-02 21:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5248,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-07 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 524800010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5248/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5248/purchase?kanal=dxf",
-      "timestamp": "2026-01-14 09:56:19",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Reservert 14. januar 2026 - Torhild</p>"
-    },
-    {
-      "id": 1550000005437,
-      "partner_id": 155,
-      "renter_id": 37,
-      "event_id": 5437,
-      "order_id": 3302,
-      "type": "20",
-      "type_text": "Annet",
-      "type_id": 52,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3302",
-      "title": "Spillkino - Tales of the Shire",
-      "begin": "2026-12-02 18:00:00",
-      "end": "2026-12-02 19:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 37
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-02 17:00:00",
-        "end": "2026-12-02 19:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5437,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-07 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 543700010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 92793,
-        "short_reference": "d1yat6",
-        "reference": "3302",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-11-05T10:39:05.0000000",
-        "updated_at": "2026-11-05T10:56:49.0000000",
-        "title": "Spillkino",
-        "slug": "spillkino",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 74757,
-            "language_id": 1,
-            "summary": null,
-            "body": "<p>Høstens siste spillkino for barn viser Tales of the Shire, et koselig spill der du spiller som hobbit.</p>\n<p> </p>\n<p>Det hobbiter liker aller best er god mat og godt selskap, så her skal man dyrke grønnsaker, sanke bær, fiske, og bruke det til å lage festmåltider.<br>Dessuten har man tatt over et hobbithull, et hus under bakken, som skal dekoreres. Å hjelpe de andre i landsbyen gir belønninger, slik som nye oppskrifter, møbler til hjemmet, og nye steder å fiske eller sanke sopp, urter, honning og mye mer.</p>\n<p> </p>\n<p>Høres det spennende ut? Spillkino er 1. onsdag hver måned denne høsten, gratis og for alle i barneskolealder ??</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 227705,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/216490.png",
-            "sort_number": 9999,
-            "extension": "png",
-            "width": 1920,
-            "height": 1080,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 227706,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/216491.png",
-            "sort_number": 9999,
-            "extension": "png",
-            "width": 1440,
-            "height": 2160,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5437/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5437/purchase?kanal=dxf",
-      "timestamp": "2026-12-02 11:33:36",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
     {
       "id": 1550000005499,
       "partner_id": 155,
@@ -1769,6 +1591,214 @@
       "purchase_url": "https://checkout.ebillett.no/155/events/5540/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5540/purchase?kanal=dxf",
       "timestamp": "2026-11-24 10:35:45",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005574,
+      "partner_id": 155,
+      "renter_id": 3,
+      "event_id": 5574,
+      "order_id": 3388,
+      "type": "FAM",
+      "type_text": "Familiearrangement",
+      "type_id": 48,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3388",
+      "title": "Romjulskos i Fyrverkeriet kulturhus og bibliotek",
+      "begin": "2026-12-28 10:00:00",
+      "end": "2026-12-28 13:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 3
+      },
+      "location": {
+        "id": 6,
+        "name": "SALONGEN",
+        "begin": "2026-12-28 10:00:00",
+        "end": "2026-12-28 13:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5574,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-02 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 557400010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 93495,
+        "short_reference": "af29cg",
+        "reference": "3388",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-11-24T10:38:26.0000000",
+        "updated_at": "2026-11-24T10:38:42.0000000",
+        "title": "Romjulskos i Fyrverkeriet kulturhus og bibliotek",
+        "slug": "romjulskos-i-fyrverkeriet-kulturhus-og-bibliotek",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75390,
+            "language_id": 1,
+            "summary": null,
+            "body": "<p>VELKOMMEN TIL JULEKOS I FYRVERKERIET!</p>\n<p><br>Vi ønsker alle små og store velkommen til Fyrverkeriet kulturhus mandag 28. desember for en dag med masse aktiviteter og hygge. Vi åpner hele huset og de besøkende kan bygge Lego, spille brettspill, bytte samlekort (alle typer), tegne, lese, bygge plus-plus og ikke minst kose seg med kaffe, saft og vafler i salongen.</p>\n<p><br>Ta med hele familien på en hyggelig dag i kulturhuset med aktiviteter som passer alle aldersgrupper.</p>\n<p><br>Tilbudet er en del av kommunens gratis ferieaktivitetsprogram for innbyggerne som blir delt digitalt, i tillegg til i papirform til alle kommunens grunnskoleelever før jul.</p>\n<p><br>Velkommen skal dere være!</p>"
+          }
+        ],
+        "assets": [
+          {
+            "id": 229615,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/218748.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 2048,
+            "height": 1152,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 229616,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/218749.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 2048,
+            "height": 1152,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5574/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5574/purchase?kanal=dxf",
+      "timestamp": "2026-11-24 10:39:02",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005419,
+      "partner_id": 155,
+      "renter_id": 3,
+      "event_id": 5419,
+      "order_id": 3287,
+      "type": "14",
+      "type_text": "Filmvisning",
+      "type_id": 41,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3287",
+      "title": "Filmvisning",
+      "begin": "2026-12-29 11:15:00",
+      "end": "2026-12-29 13:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 3
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-29 11:15:00",
+        "end": "2026-12-29 13:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5419,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-03 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 541900010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 88069,
+        "short_reference": "g5l1cw",
+        "reference": "3287",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-06-16T12:28:10.0000000",
+        "updated_at": "2026-06-16T12:28:11.0000000",
+        "title": "Filmvisning",
+        "slug": "filmvisning",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "assets": [
+          {
+            "id": 216541,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/203776.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 3840,
+            "height": 2160,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5419/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5419/purchase?kanal=dxf",
+      "timestamp": "2026-06-16 12:28:24",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
