@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 39,
+    "total": 40,
     "page_size": "20",
     "page_number": 1,
     "pages": 2,
@@ -797,7 +797,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
-      "timestamp": "2026-12-03 06:40:41",
+      "timestamp": "2026-12-03 13:32:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -930,7 +930,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
-      "timestamp": "2026-12-02 20:17:17",
+      "timestamp": "2026-12-03 13:32:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
