@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 40,
+    "total": 39,
     "page_size": "20",
     "page_number": 1,
     "pages": 2,
@@ -10,69 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005499,
-      "partner_id": 155,
-      "renter_id": 16,
-      "event_id": 5499,
-      "order_id": 3332,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3332",
-      "title": "Øvelse Dramalek",
-      "begin": "2026-12-06 11:00:00",
-      "end": "2026-12-06 13:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 16
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-06 11:00:00",
-        "end": "2026-12-06 13:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5499,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-11 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 549900010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5499/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5499/purchase?kanal=dxf",
-      "timestamp": "2026-09-15 13:06:03",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
     {
       "id": 1550000005482,
       "partner_id": 155,
@@ -1803,6 +1740,69 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": ""
+    },
+    {
+      "id": 1550000005251,
+      "partner_id": 155,
+      "renter_id": 19,
+      "event_id": 5251,
+      "order_id": 3116,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3116",
+      "title": "Vestre Toten barne- og ungdomsteater; Øvelse",
+      "begin": "2027-01-06 16:00:00",
+      "end": "2027-01-06 21:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 19
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2027-01-06 16:00:00",
+        "end": "2027-01-06 21:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5251,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-11 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 428,
+          "reserved": 0,
+          "available": 428,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 525100010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5251/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5251/purchase?kanal=dxf",
+      "timestamp": "2026-01-14 09:56:19",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": "<p>Reservert 14. januar 2026 - Torhild</p>"
     }
   ]
 }
