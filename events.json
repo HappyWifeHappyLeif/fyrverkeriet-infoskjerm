@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total": 39,
+    "total": 43,
     "page_size": "20",
     "page_number": 1,
-    "pages": 2,
+    "pages": 3,
     "page_previous_url": null,
     "page_next_url": "https://public.dx.no/v1/partners/155/events?page=2&size=20",
     "from": 1,
@@ -1000,6 +1000,69 @@
       "note": "<p>Reservert av Mona 24.11.26<br><br>Raufoss bridgeklubb har bedt om å låne kst mandag 14. desember på kvelden. De skal ha spillkveld og julebord. Har gitt beskjed om at de da må leie salen og at prisen er 1500 kr.</p>"
     },
     {
+      "id": 1550000005526,
+      "partner_id": 155,
+      "renter_id": 5,
+      "event_id": 5526,
+      "order_id": 3316,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3316",
+      "title": "Øvelse Raufoss Musikkorps",
+      "begin": "2026-12-14 18:00:00",
+      "end": "2026-12-14 23:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 5
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-14 18:00:00",
+        "end": "2026-12-14 23:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5526,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-19 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 428,
+          "reserved": 0,
+          "available": 428,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 552600010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:19:07",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
       "id": 1550000005483,
       "partner_id": 155,
       "renter_id": 37,
@@ -1178,6 +1241,132 @@
       "note": "<p>Møte Marit Jensen 12/11</p>\n<p>Har Ksal fram til kl.12, men hadde tenkt å avslutte møtet i Ksal kl. 11 og ta i bruk salongen til lunch 11-12 . Jeg har ført inn dette i kalender etter møte med Jensen.</p>\n<p>Mtp. at Ksal skal leies ut fra 12 til ekstern leietaker passer det bra at stab/støtte ikke trenger Ksal helt fram til 12, for leietaker skal rigge langbord for 100+ stk. Dette arrangementet skal starte kl. 13, så tilgang på Ksal 11.15 i stedet for 12.00 gjør jobben enklere for ekstern.</p>"
     },
     {
+      "id": 1550000005539,
+      "partner_id": 155,
+      "renter_id": 3,
+      "event_id": 5539,
+      "order_id": 3354,
+      "type": "14",
+      "type_text": "Filmvisning",
+      "type_id": 41,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3354",
+      "title": "Julefilm",
+      "begin": "2026-12-15 11:15:00",
+      "end": "2026-12-15 12:30:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 3
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-15 10:00:00",
+        "end": "2026-12-15 13:30:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5539,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-20 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 553900010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5539/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5539/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:19:02",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005563,
+      "partner_id": 155,
+      "renter_id": 315,
+      "event_id": 5563,
+      "order_id": 3376,
+      "type": "17",
+      "type_text": "Julebord",
+      "type_id": 44,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3376",
+      "title": "Raufoss Aluminium julelunch",
+      "begin": "2026-12-15 12:00:00",
+      "end": "2026-12-15 17:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 315
+      },
+      "location": {
+        "id": 2,
+        "name": "KOMMUNESTYRESAL",
+        "begin": "2026-12-15 12:00:00",
+        "end": "2026-12-15 17:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5563,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-20 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 556300010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5563/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5563/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:18:58",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": "<p>Telefon 11 11 Ksal 12-17 Kjøkken hele dagen</p>\n<p>12/11 Avtalt med Jensen stab/støtte som har Ksal fram til 12 at ny leietaker kan ta i bruk Ksal fra 11.15 for å rigge langbord etc.</p>"
+    },
+    {
       "id": 1550000005250,
       "partner_id": 155,
       "renter_id": 19,
@@ -1304,6 +1493,69 @@
       "note": "Reservert 28. oktober 2025 - Torhild\n\nBestilt av Tom Erik Støen Østli"
     },
     {
+      "id": 1550000005527,
+      "partner_id": 155,
+      "renter_id": 5,
+      "event_id": 5527,
+      "order_id": 3316,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3316",
+      "title": "Øvelse Raufoss Musikkorps",
+      "begin": "2026-12-21 18:00:00",
+      "end": "2026-12-21 23:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 5
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-21 18:00:00",
+        "end": "2026-12-21 23:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5527,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-26 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 428,
+          "reserved": 0,
+          "available": 428,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 552700010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:19:18",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
       "id": 1550000005484,
       "partner_id": 155,
       "renter_id": 37,
@@ -1417,392 +1669,6 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": ""
-    },
-    {
-      "id": 1550000005540,
-      "partner_id": 155,
-      "renter_id": 3,
-      "event_id": 5540,
-      "order_id": 3355,
-      "type": "14",
-      "type_text": "Filmvisning",
-      "type_id": 41,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3355",
-      "title": "Ferieaktivitet: Gratis julefilm",
-      "begin": "2026-12-22 11:15:00",
-      "end": "2026-12-22 12:40:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 3
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-22 11:15:00",
-        "end": "2026-12-22 12:40:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5540,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-27 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 554000010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 93494,
-        "short_reference": "z9lpp7",
-        "reference": "3355",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-11-24T10:34:22.0000000",
-        "updated_at": "2026-11-24T10:35:33.0000000",
-        "title": "Julefilm",
-        "slug": "julefilm",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 75389,
-            "language_id": 1,
-            "summary": null,
-            "body": "<p>GRATIS JULEFILMVISNING</p>\n<p><br>Som en del av Vestre Toten kommunes ferieaktivitetsprogram viser vi en morsom julefilm som passer for alle.</p>\n<p><br>Vi viser en film der en familie har lånt et forlatt hus for å feire jul på landet, uten å ane at huset allerede er bebodd! En musefamilie er nemlig også klare til jul, og de er ikke interessert i besøk.</p>\n<p><br>Gratis popkorn til alle. Ta gjerne med egen drikke. Filmen varer i 1t 20 min.</p>\n<p><br>Velkommen!</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 229613,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/218746.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 2048,
-            "height": 1152,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 229614,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/218747.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 2048,
-            "height": 1152,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5540/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5540/purchase?kanal=dxf",
-      "timestamp": "2026-11-24 10:35:45",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005574,
-      "partner_id": 155,
-      "renter_id": 3,
-      "event_id": 5574,
-      "order_id": 3388,
-      "type": "FAM",
-      "type_text": "Familiearrangement",
-      "type_id": 48,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3388",
-      "title": "Romjulskos i Fyrverkeriet kulturhus og bibliotek",
-      "begin": "2026-12-28 10:00:00",
-      "end": "2026-12-28 13:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 3
-      },
-      "location": {
-        "id": 6,
-        "name": "SALONGEN",
-        "begin": "2026-12-28 10:00:00",
-        "end": "2026-12-28 13:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5574,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-04-02 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 557400010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 93495,
-        "short_reference": "af29cg",
-        "reference": "3388",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-11-24T10:38:26.0000000",
-        "updated_at": "2026-11-24T10:38:42.0000000",
-        "title": "Romjulskos i Fyrverkeriet kulturhus og bibliotek",
-        "slug": "romjulskos-i-fyrverkeriet-kulturhus-og-bibliotek",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 75390,
-            "language_id": 1,
-            "summary": null,
-            "body": "<p>VELKOMMEN TIL JULEKOS I FYRVERKERIET!</p>\n<p><br>Vi ønsker alle små og store velkommen til Fyrverkeriet kulturhus mandag 28. desember for en dag med masse aktiviteter og hygge. Vi åpner hele huset og de besøkende kan bygge Lego, spille brettspill, bytte samlekort (alle typer), tegne, lese, bygge plus-plus og ikke minst kose seg med kaffe, saft og vafler i salongen.</p>\n<p><br>Ta med hele familien på en hyggelig dag i kulturhuset med aktiviteter som passer alle aldersgrupper.</p>\n<p><br>Tilbudet er en del av kommunens gratis ferieaktivitetsprogram for innbyggerne som blir delt digitalt, i tillegg til i papirform til alle kommunens grunnskoleelever før jul.</p>\n<p><br>Velkommen skal dere være!</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 229615,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/218748.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 2048,
-            "height": 1152,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 229616,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/218749.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 2048,
-            "height": 1152,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5574/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5574/purchase?kanal=dxf",
-      "timestamp": "2026-11-24 10:39:02",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005419,
-      "partner_id": 155,
-      "renter_id": 3,
-      "event_id": 5419,
-      "order_id": 3287,
-      "type": "14",
-      "type_text": "Filmvisning",
-      "type_id": 41,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3287",
-      "title": "Filmvisning",
-      "begin": "2026-12-29 11:15:00",
-      "end": "2026-12-29 13:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 3
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-29 11:15:00",
-        "end": "2026-12-29 13:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5419,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-04-03 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 541900010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 88069,
-        "short_reference": "g5l1cw",
-        "reference": "3287",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-06-16T12:28:10.0000000",
-        "updated_at": "2026-06-16T12:28:11.0000000",
-        "title": "Filmvisning",
-        "slug": "filmvisning",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "assets": [
-          {
-            "id": 216541,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/203776.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 3840,
-            "height": 2160,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5419/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5419/purchase?kanal=dxf",
-      "timestamp": "2026-06-16 12:28:24",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005251,
-      "partner_id": 155,
-      "renter_id": 19,
-      "event_id": 5251,
-      "order_id": 3116,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3116",
-      "title": "Vestre Toten barne- og ungdomsteater; Øvelse",
-      "begin": "2027-01-06 16:00:00",
-      "end": "2027-01-06 21:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 19
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2027-01-06 16:00:00",
-        "end": "2027-01-06 21:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5251,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-04-11 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 525100010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5251/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5251/purchase?kanal=dxf",
-      "timestamp": "2026-01-14 09:56:19",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Reservert 14. januar 2026 - Torhild</p>"
     }
   ]
 }
