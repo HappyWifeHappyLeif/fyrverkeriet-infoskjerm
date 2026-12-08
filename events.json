@@ -531,8 +531,8 @@
           "web": true,
           "sold": 131,
           "capacity": 408,
-          "reserved": 4,
-          "available": 273,
+          "reserved": 0,
+          "available": 277,
           "tickets": null,
           "price_categories": [
             {
@@ -619,7 +619,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
-      "timestamp": "2026-12-08 15:32:35",
+      "timestamp": "2026-12-08 16:14:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -752,7 +752,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
-      "timestamp": "2026-12-08 14:04:17",
+      "timestamp": "2026-12-08 16:22:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
