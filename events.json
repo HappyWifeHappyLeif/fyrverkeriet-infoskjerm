@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 83,
+    "total": 82,
     "page_size": "20",
     "page_number": 1,
     "pages": 5,
@@ -10,121 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005498,
-      "partner_id": 155,
-      "renter_id": 37,
-      "event_id": 5498,
-      "order_id": 3331,
-      "type": "14",
-      "type_text": "Filmvisning",
-      "type_id": 41,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3331",
-      "title": "Babyfilm",
-      "begin": "2026-12-11 10:00:00",
-      "end": "2026-12-11 12:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 37
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-11 08:00:00",
-        "end": "2026-12-11 12:30:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5498,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-16 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 549800010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 91266,
-        "short_reference": "cb49sp",
-        "reference": "3331",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-09-24T16:28:44.0000000",
-        "updated_at": "2026-09-24T16:32:32.0000000",
-        "title": "Babyfilm",
-        "slug": "babyfilm",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 73533,
-            "language_id": 1,
-            "summary": null,
-            "body": "<p>Velkommen til babyfilm i Fyrverkerisalen!<br>Gratis – Bare møt opp!</p>\n<p>Her kan foreldre og foresatte med barn i alderen 0–2 år se film i hyggelige og avslappede omgivelser sammen med andre småbarnsforeldre.</p>\n<p>Filmene som vises er for voksne. Vi demper lyd og lys i salen slik at det skal bli behagelig for de minste :)</p>\n<p>Filmvisningen er tilpasset målgruppen, så det er selvfølgelig rom for både bevegelse, mating, pludring, lek og soving.</p>\n<p>Spør biblioteket om hvilken film som vises.<br>Gratis – Bare møt opp!</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 224087,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/212321.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 5040,
-            "height": 2835,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 224088,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/212322.png",
-            "sort_number": 9999,
-            "extension": "png",
-            "width": 2340,
-            "height": 3307,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5498/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5498/purchase?kanal=dxf",
-      "timestamp": "2026-09-29 06:32:29",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Film som vises: Little Women</p>"
-    },
     {
       "id": 1550000005558,
       "partner_id": 155,
@@ -1773,6 +1658,121 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": "<p>Reservert 14. januar 2026 - Torhild</p>"
+    },
+    {
+      "id": 1550000005613,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5613,
+      "order_id": 3401,
+      "type": "LIT",
+      "type_text": "Litteraturarr.",
+      "type_id": 20,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3401",
+      "title": "Litterært kvarter",
+      "begin": "2027-01-07 12:00:00",
+      "end": "2027-01-07 12:15:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-07 12:00:00",
+        "end": "2027-01-07 12:15:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5613,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-12 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 561300010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94050,
+        "short_reference": "wy56rz",
+        "reference": "3401",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:35:19.0000000",
+        "updated_at": "2026-12-10T12:38:19.0000000",
+        "title": "Litterært kvarter",
+        "slug": "litteraert-kvarter",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75880,
+            "language_id": 1,
+            "summary": "Hver torsdag fra januar og ut april presenterer vi ei bok. Boka kan være ny eller gammel, norsk eller utenlandsk, og av forskjellige sjangre.\n\nLitterært kvarter er en hyggelig møteplass der du får servert kaffe, te og twist.",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231074,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220426.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1587,
+            "height": 2244,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231078,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220430.png",
+            "sort_number": 9999,
+            "extension": "png",
+            "width": 3375,
+            "height": 3375,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5613/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5613/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:38:30",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
     }
   ]
 }
