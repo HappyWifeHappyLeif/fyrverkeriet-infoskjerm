@@ -1,193 +1,15 @@
 {
   "meta": {
-    "total": 82,
+    "total": 80,
     "page_size": "20",
     "page_number": 1,
-    "pages": 5,
+    "pages": 4,
     "page_previous_url": null,
     "page_next_url": "https://public.dx.no/v1/partners/155/events?page=2&size=20",
     "from": 1,
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005558,
-      "partner_id": 155,
-      "renter_id": 148,
-      "event_id": 5558,
-      "order_id": 3371,
-      "type": "JUL",
-      "type_text": "Juletrefest",
-      "type_id": 47,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3371",
-      "title": "Vestrumenga b.hage juletrefest",
-      "begin": "2026-12-12 10:00:00",
-      "end": "2026-12-12 17:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 148
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-12 10:00:00",
-        "end": "2026-12-12 17:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5558,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-17 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 555800010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5558/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5558/purchase?kanal=dxf",
-      "timestamp": "2026-11-03 14:44:10",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Epost Suzanne F Westrum 28/10 Vi skal ha juletrefest for barnehagen Vestrumenga og lurer på om kommunestyresalen er ledig 12. desember kl. 14-16?</p>\n<p>Svart Prisen for leie på helg er 3000 kr. Det er ledig 12/12, jeg har reservert fra 12-17, så det er tid til å gjøre klart og å rydde opp igjen etterpå.</p>\n<p>Epost Suzanne 3/11 Det takker vi ja til, og jeg kan stå ansvarlig. </p>"
-    },
-    {
-      "id": 1550000005280,
-      "partner_id": 155,
-      "renter_id": 25,
-      "event_id": 5280,
-      "order_id": 3147,
-      "type": "3",
-      "type_text": "Dans",
-      "type_id": 14,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3147",
-      "title": "Dance4Fun Juleshow øving",
-      "begin": "2026-12-12 14:00:00",
-      "end": "2026-12-12 16:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 25
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-12 09:00:00",
-        "end": "2026-12-12 18:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5280,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-17 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 528000010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 91580,
-        "short_reference": "y8d1ss",
-        "reference": "3147",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-10-03T11:24:10.0000000",
-        "updated_at": "2026-10-03T11:41:56.0000000",
-        "title": "Dance4Fun Juleshow ØVELSE",
-        "slug": "dance4fun-juleshow-ovelse",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 73770,
-            "language_id": 1,
-            "summary": null,
-            "body": "<p>Vi gleder oss til å se nettopp deg i salen!</p>"
-          }
-        ],
-        "assets": [
-          {
-            "id": 224793,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/213153.jpeg",
-            "sort_number": 9999,
-            "extension": "jpeg",
-            "width": 1080,
-            "height": 1920,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 224797,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/213157.jpeg",
-            "sort_number": 9999,
-            "extension": "jpeg",
-            "width": 1080,
-            "height": 649,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5280/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5280/purchase?kanal=dxf",
-      "timestamp": "2026-11-03 14:47:17",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
     {
       "id": 1550000005281,
       "partner_id": 155,
@@ -315,7 +137,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
-      "timestamp": "2026-12-12 21:18:17",
+      "timestamp": "2026-12-12 23:08:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -358,10 +180,10 @@
           "begin_web": "2026-10-02 13:02:50",
           "end_web": null,
           "web": true,
-          "sold": 172,
+          "sold": 175,
           "capacity": 408,
           "reserved": 0,
-          "available": 236,
+          "available": 233,
           "tickets": null,
           "price_categories": [
             {
@@ -448,7 +270,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
-      "timestamp": "2026-12-12 21:20:16",
+      "timestamp": "2026-12-12 23:08:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -581,69 +403,6 @@
       "note": "<p>Reservert av Mona 24.11.26<br><br>Raufoss bridgeklubb har bedt om å låne kst mandag 14. desember på kvelden. De skal ha spillkveld og julebord. Har gitt beskjed om at de da må leie salen og at prisen er 1500 kr.</p>"
     },
     {
-      "id": 1550000005526,
-      "partner_id": 155,
-      "renter_id": 5,
-      "event_id": 5526,
-      "order_id": 3316,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3316",
-      "title": "Øvelse Raufoss Musikkorps",
-      "begin": "2026-12-14 18:00:00",
-      "end": "2026-12-14 23:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 5
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-14 18:00:00",
-        "end": "2026-12-14 23:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5526,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-19 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 552600010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
-      "timestamp": "2026-12-07 12:19:07",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
       "id": 1550000005483,
       "partner_id": 155,
       "renter_id": 37,
@@ -753,6 +512,69 @@
       "purchase_url": "https://checkout.ebillett.no/155/events/5483/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5483/purchase?kanal=dxf",
       "timestamp": "2026-09-02 08:10:51",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005526,
+      "partner_id": 155,
+      "renter_id": 5,
+      "event_id": 5526,
+      "order_id": 3316,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3316",
+      "title": "Øvelse Raufoss Musikkorps",
+      "begin": "2026-12-14 18:00:00",
+      "end": "2026-12-14 23:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 5
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-14 18:00:00",
+        "end": "2026-12-14 23:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5526,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-19 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 428,
+          "reserved": 0,
+          "available": 428,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 552600010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:19:07",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -1769,6 +1591,184 @@
       "purchase_url": "https://checkout.ebillett.no/155/events/5613/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5613/purchase?kanal=dxf",
       "timestamp": "2026-12-10 12:38:30",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005562,
+      "partner_id": 155,
+      "renter_id": 3,
+      "event_id": 5562,
+      "order_id": 3375,
+      "type": "MØT",
+      "type_text": "Møte",
+      "type_id": 21,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3375",
+      "title": "Bursdagsfeiring, kultur",
+      "begin": "2027-01-11 12:00:00",
+      "end": "2027-01-11 15:30:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 3
+      },
+      "location": {
+        "id": 6,
+        "name": "SALONGEN",
+        "begin": "2027-01-11 12:00:00",
+        "end": "2027-01-11 15:30:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5562,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-16 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 556200010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5562/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5562/purchase?kanal=dxf",
+      "timestamp": "2026-11-11 11:32:57",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": "<p>Elisabeth Lund<br>Hei</p>\n<p>Vil gjerne booke Salongen til markering av Hilde Skoglis 60-års dag mandag 11.01.27 fra 12-15.30</p>"
+    },
+    {
+      "id": 1550000005587,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5587,
+      "order_id": 3400,
+      "type": "20",
+      "type_text": "Annet",
+      "type_id": 52,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3400",
+      "title": "Avlogga",
+      "begin": "2027-01-11 19:00:00",
+      "end": "2027-01-11 20:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-11 19:00:00",
+        "end": "2027-01-11 20:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5587,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-16 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 558700010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94047,
+        "short_reference": "x3t2eni",
+        "reference": "3400",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:21:02.0000000",
+        "updated_at": "2026-12-10T12:24:51.0000000",
+        "title": "Avlogga",
+        "slug": "avlogga",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75877,
+            "language_id": 1,
+            "summary": "Sliter du med å legge fra deg telefonen? Ta grep på en enkel måte! Kom på biblioteket på mandagskveldene og finn på noe annet å gjøre. Du kan ta med deg noe å drive med, låne en bok å lese i, et spill å spille eller et ark å fargelegge. Kom alene eller med noen.\n\nDet blir enkel servering og dempet musikk.\n\nVelkommen!",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231065,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220415.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1414,
+            "height": 2000,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231069,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220419.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1920,
+            "height": 1080,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5587/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5587/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:22:01",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
