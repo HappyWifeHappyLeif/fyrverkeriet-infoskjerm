@@ -227,8 +227,8 @@
           "web": true,
           "sold": 163,
           "capacity": 408,
-          "reserved": 0,
-          "available": 245,
+          "reserved": 3,
+          "available": 242,
           "tickets": null,
           "price_categories": [
             {
@@ -315,7 +315,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
-      "timestamp": "2026-12-12 09:20:16",
+      "timestamp": "2026-12-12 11:34:59",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -358,10 +358,10 @@
           "begin_web": "2026-10-02 13:02:50",
           "end_web": null,
           "web": true,
-          "sold": 165,
+          "sold": 170,
           "capacity": 408,
           "reserved": 0,
-          "available": 243,
+          "available": 238,
           "tickets": null,
           "price_categories": [
             {
@@ -448,7 +448,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5282/purchase?kanal=dxf",
-      "timestamp": "2026-12-12 08:56:17",
+      "timestamp": "2026-12-12 11:16:17",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
