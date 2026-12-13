@@ -47,10 +47,10 @@
           "begin_web": "2026-10-02 12:56:17",
           "end_web": null,
           "web": true,
-          "sold": 188,
-          "capacity": 408,
+          "sold": 189,
+          "capacity": 407,
           "reserved": 0,
-          "available": 220,
+          "available": 218,
           "tickets": null,
           "price_categories": [
             {
@@ -137,7 +137,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5281/purchase?kanal=dxf",
-      "timestamp": "2026-12-13 00:12:17",
+      "timestamp": "2026-12-13 02:39:00",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
