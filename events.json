@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 78,
+    "total": 75,
     "page_size": "20",
     "page_number": 1,
     "pages": 4,
@@ -10,195 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005564,
-      "partner_id": 155,
-      "renter_id": 76,
-      "event_id": 5564,
-      "order_id": 3377,
-      "type": "17",
-      "type_text": "Julebord",
-      "type_id": 44,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3377",
-      "title": "Julelunch stab/støtte",
-      "begin": "2026-12-15 08:00:00",
-      "end": "2026-12-15 12:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 76
-      },
-      "location": {
-        "id": 6,
-        "name": "SALONGEN",
-        "begin": "2026-12-15 08:00:00",
-        "end": "2026-12-15 12:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5564,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-20 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 556400010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5564/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5564/purchase?kanal=dxf",
-      "timestamp": "2026-11-12 09:55:57",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Møte Marit Jensen 12/11</p>\n<p>Har Ksal fram til kl.12, men hadde tenkt å avslutte møtet i Ksal kl. 11 og ta i bruk salongen til lunch 11-12 . Jeg har ført inn dette i kalender etter møte med Jensen.</p>\n<p>Mtp. at Ksal skal leies ut fra 12 til ekstern leietaker passer det bra at stab/støtte ikke trenger Ksal helt fram til 12, for leietaker skal rigge langbord for 100+ stk. Dette arrangementet skal starte kl. 13, så tilgang på Ksal 11.15 i stedet for 12.00 gjør jobben enklere for ekstern.</p>"
-    },
-    {
-      "id": 1550000005539,
-      "partner_id": 155,
-      "renter_id": 3,
-      "event_id": 5539,
-      "order_id": 3354,
-      "type": "14",
-      "type_text": "Filmvisning",
-      "type_id": 41,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3354",
-      "title": "Julefilm",
-      "begin": "2026-12-15 11:15:00",
-      "end": "2026-12-15 12:30:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 3
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-15 10:00:00",
-        "end": "2026-12-15 13:30:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5539,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-20 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 553900010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5539/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5539/purchase?kanal=dxf",
-      "timestamp": "2026-12-07 12:19:02",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005563,
-      "partner_id": 155,
-      "renter_id": 315,
-      "event_id": 5563,
-      "order_id": 3376,
-      "type": "17",
-      "type_text": "Julebord",
-      "type_id": 44,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3376",
-      "title": "Raufoss Aluminium julelunch",
-      "begin": "2026-12-15 12:00:00",
-      "end": "2026-12-15 19:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 315
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-15 12:00:00",
-        "end": "2026-12-15 19:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5563,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-20 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 556300010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5563/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5563/purchase?kanal=dxf",
-      "timestamp": "2026-12-07 13:51:04",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Telefon 11 11 Ksal 12-17 Kjøkken hele dagen</p>\n<p>12/11 Avtalt med Jensen stab/støtte som har Ksal fram til 12 at ny leietaker kan ta i bruk Ksal fra 11.15 for å rigge langbord etc.</p>"
-    },
     {
       "id": 1550000005250,
       "partner_id": 155,
@@ -1789,6 +1600,247 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": ""
+    },
+    {
+      "id": 1550000005589,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5589,
+      "order_id": 3400,
+      "type": "20",
+      "type_text": "Annet",
+      "type_id": 52,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3400",
+      "title": "Avlogga",
+      "begin": "2027-01-25 19:00:00",
+      "end": "2027-01-25 20:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-25 19:00:00",
+        "end": "2027-01-25 20:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5589,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-30 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 558900010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94047,
+        "short_reference": "x3t2eni",
+        "reference": "3400",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:21:02.0000000",
+        "updated_at": "2026-12-10T12:24:51.0000000",
+        "title": "Avlogga",
+        "slug": "avlogga",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75877,
+            "language_id": 1,
+            "summary": "Sliter du med å legge fra deg telefonen? Ta grep på en enkel måte! Kom på biblioteket på mandagskveldene og finn på noe annet å gjøre. Du kan ta med deg noe å drive med, låne en bok å lese i, et spill å spille eller et ark å fargelegge. Kom alene eller med noen.\n\nDet blir enkel servering og dempet musikk.\n\nVelkommen!",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231065,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220415.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1414,
+            "height": 2000,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231069,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220419.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1920,
+            "height": 1080,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5589/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5589/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:22:01",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005500,
+      "partner_id": 155,
+      "renter_id": 16,
+      "event_id": 5500,
+      "order_id": 3333,
+      "type": "RIG",
+      "type_text": "Rigging",
+      "type_id": 37,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3333",
+      "title": "Opprigg",
+      "begin": "2027-01-26 10:00:00",
+      "end": "2027-01-26 13:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 16
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2027-01-26 10:00:00",
+        "end": "2027-01-26 13:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5500,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-05-01 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 550000010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5500/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5500/purchase?kanal=dxf",
+      "timestamp": "2026-10-26 14:36:31",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": "<p>Benedikte 17.09.26 : Er Fyrverkerisalensalen ledig i uke 4?  Opprigg og sceneprøver fra og med tirsdag 26. Januar til og med fredag 29. Januar, og forestillinger 30. Og 31. januar.</p>"
+    },
+    {
+      "id": 1550000005501,
+      "partner_id": 155,
+      "renter_id": 16,
+      "event_id": 5501,
+      "order_id": 3334,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3334",
+      "title": "Sceneprøver",
+      "begin": "2027-01-26 13:00:00",
+      "end": "2027-01-26 21:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 16
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2027-01-26 13:00:00",
+        "end": "2027-01-26 21:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5501,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-05-01 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 550100010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5501/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5501/purchase?kanal=dxf",
+      "timestamp": "2026-09-17 10:41:44",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": "<p>Benedikte 17/9: Opprigg og sceneprøver fra og med tirsdag 26. Januar til og med fredag 29. Januar, og forestillinger 30. Og 31. januar.</p>\n<p> </p>"
     }
   ]
 }
