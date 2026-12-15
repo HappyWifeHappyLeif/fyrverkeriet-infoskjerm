@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 80,
+    "total": 76,
     "page_size": "20",
     "page_number": 1,
     "pages": 4,
@@ -10,310 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005166,
-      "partner_id": 155,
-      "renter_id": 174,
-      "event_id": 5166,
-      "order_id": 3051,
-      "type": "MØT",
-      "type_text": "Møte",
-      "type_id": 21,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3051",
-      "title": "Kommunedirektørens ledermøte",
-      "begin": "2026-12-14 08:00:00",
-      "end": "2026-12-14 16:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 174
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-14 08:00:00",
-        "end": "2026-12-14 16:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5166,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-19 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 100,
-          "reserved": 0,
-          "available": 100,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 516600010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5166/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5166/purchase?kanal=dxf",
-      "timestamp": "2025-11-10 07:32:55",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "Bestilt av Bjørn Fauchald"
-    },
-    {
-      "id": 1550000005576,
-      "partner_id": 155,
-      "renter_id": 97,
-      "event_id": 5576,
-      "order_id": 3390,
-      "type": "12",
-      "type_text": "Selskap",
-      "type_id": 39,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3390",
-      "title": "Raufoss bridgeklubb",
-      "begin": "2026-12-14 17:00:00",
-      "end": "2026-12-14 23:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 97
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-14 17:00:00",
-        "end": "2026-12-14 23:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5576,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-19 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 0,
-          "reserved": 0,
-          "available": 0,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 557600010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5576/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5576/purchase?kanal=dxf",
-      "timestamp": "2026-11-25 08:46:55",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "<p>Reservert av Mona 24.11.26<br><br>Raufoss bridgeklubb har bedt om å låne kst mandag 14. desember på kvelden. De skal ha spillkveld og julebord. Har gitt beskjed om at de da må leie salen og at prisen er 1500 kr.</p>"
-    },
-    {
-      "id": 1550000005526,
-      "partner_id": 155,
-      "renter_id": 5,
-      "event_id": 5526,
-      "order_id": 3316,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3316",
-      "title": "Øvelse Raufoss Musikkorps",
-      "begin": "2026-12-14 18:00:00",
-      "end": "2026-12-14 23:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 5
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-14 18:00:00",
-        "end": "2026-12-14 23:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5526,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-19 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 552600010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5526/purchase?kanal=dxf",
-      "timestamp": "2026-12-07 12:19:07",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005483,
-      "partner_id": 155,
-      "renter_id": 37,
-      "event_id": 5483,
-      "order_id": 3323,
-      "type": "20",
-      "type_text": "Annet",
-      "type_id": 52,
-      "visibility": "visible",
-      "ticket_sale_type": "open",
-      "ticket_sale_type_id": 1,
-      "production_reference": "3323",
-      "title": "Avlogga",
-      "begin": "2026-12-14 18:00:00",
-      "end": "2026-12-14 19:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 37
-      },
-      "location": {
-        "id": 11,
-        "name": "FYRVERKERIET BIBLIOTEK",
-        "begin": "2026-12-14 18:00:00",
-        "end": "2026-12-14 19:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5483,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-19 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 80,
-          "reserved": 0,
-          "available": 80,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 548300010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": {
-        "id": 90227,
-        "short_reference": "cq8m2m",
-        "reference": "3323",
-        "tags": null,
-        "parent_id": null,
-        "parent_reference": null,
-        "created_at": "2026-09-02T08:05:20.0000000",
-        "updated_at": "2026-09-02T08:08:18.0000000",
-        "title": "Avlogga",
-        "slug": "avlogga",
-        "title_original": null,
-        "language_iso": null,
-        "subtitle_iso": null,
-        "contents": [
-          {
-            "id": 72727,
-            "language_id": 1,
-            "summary": "Sliter du med å legge fra deg telefonen? Ta grep på en enkel måte! Kom på biblioteket på mandagskveldene og finn på noe annet å gjøre. Du kan ta med deg noe å drive med, låne en bok å lese i, et spill å spille eller et ark å fargelegge. Kom alene eller med noen.\n\nDet blir enkel servering og dempet musikk.\n\nVelkommen!",
-            "body": null
-          }
-        ],
-        "assets": [
-          {
-            "id": 221711,
-            "type_id": 1,
-            "type": "poster",
-            "url": "https://mff.dx.no/209675.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 1414,
-            "height": 2000,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          },
-          {
-            "id": 221712,
-            "type_id": 2,
-            "type": "image",
-            "url": "https://mff.dx.no/209676.jpg",
-            "sort_number": 9999,
-            "extension": "jpg",
-            "width": 1920,
-            "height": 1080,
-            "focal_point_z": null,
-            "focal_point_y": null,
-            "focal_point_x": null,
-            "tags": []
-          }
-        ]
-      },
-      "purchase_url": "https://checkout.ebillett.no/155/events/5483/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5483/purchase?kanal=dxf",
-      "timestamp": "2026-09-02 08:10:51",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
     {
       "id": 1550000005564,
       "partner_id": 155,
@@ -630,6 +326,69 @@
       "note": "Reservert 28. oktober 2025 - Torhild\n\nBestilt av Tom Erik Støen Østli"
     },
     {
+      "id": 1550000005527,
+      "partner_id": 155,
+      "renter_id": 5,
+      "event_id": 5527,
+      "order_id": 3316,
+      "type": "ØVE",
+      "type_text": "Øvelse",
+      "type_id": 28,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3316",
+      "title": "Øvelse Raufoss Musikkorps",
+      "begin": "2026-12-21 18:00:00",
+      "end": "2026-12-21 23:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 5
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2026-12-21 18:00:00",
+        "end": "2026-12-21 23:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5527,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-03-26 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 428,
+          "reserved": 0,
+          "available": 428,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 552700010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
+      "timestamp": "2026-12-07 12:19:18",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
       "id": 1550000005484,
       "partner_id": 155,
       "renter_id": 37,
@@ -739,69 +498,6 @@
       "purchase_url": "https://checkout.ebillett.no/155/events/5484/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5484/purchase?kanal=dxf",
       "timestamp": "2026-09-02 08:10:51",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": ""
-    },
-    {
-      "id": 1550000005527,
-      "partner_id": 155,
-      "renter_id": 5,
-      "event_id": 5527,
-      "order_id": 3316,
-      "type": "ØVE",
-      "type_text": "Øvelse",
-      "type_id": 28,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3316",
-      "title": "Øvelse Raufoss Musikkorps",
-      "begin": "2026-12-21 18:00:00",
-      "end": "2026-12-21 23:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 5
-      },
-      "location": {
-        "id": 1,
-        "name": "FYRVERKERISALEN",
-        "begin": "2026-12-21 18:00:00",
-        "end": "2026-12-21 23:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5527,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-26 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 428,
-          "reserved": 0,
-          "available": 428,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 552700010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5527/purchase?kanal=dxf",
-      "timestamp": "2026-12-07 12:19:18",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -1681,6 +1377,414 @@
       "purchase_url": "https://checkout.ebillett.no/155/events/5571/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5571/purchase?kanal=dxf",
       "timestamp": "2026-12-10 13:40:08",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005615,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5615,
+      "order_id": 3401,
+      "type": "LIT",
+      "type_text": "Litteraturarr.",
+      "type_id": 20,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3401",
+      "title": "Litterært kvarter",
+      "begin": "2027-01-14 12:00:00",
+      "end": "2027-01-14 12:15:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-14 12:00:00",
+        "end": "2027-01-14 12:15:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5615,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-19 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 561500010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94050,
+        "short_reference": "wy56rz",
+        "reference": "3401",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:35:19.0000000",
+        "updated_at": "2026-12-10T12:38:19.0000000",
+        "title": "Litterært kvarter",
+        "slug": "litteraert-kvarter",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75880,
+            "language_id": 1,
+            "summary": "Hver torsdag fra januar og ut april presenterer vi ei bok. Boka kan være ny eller gammel, norsk eller utenlandsk, og av forskjellige sjangre.\n\nLitterært kvarter er en hyggelig møteplass der du får servert kaffe, te og twist.",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231074,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220426.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1587,
+            "height": 2244,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231078,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220430.png",
+            "sort_number": 9999,
+            "extension": "png",
+            "width": 3375,
+            "height": 3375,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5615/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5615/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:38:30",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005588,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5588,
+      "order_id": 3400,
+      "type": "20",
+      "type_text": "Annet",
+      "type_id": 52,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3400",
+      "title": "Avlogga",
+      "begin": "2027-01-18 19:00:00",
+      "end": "2027-01-18 20:00:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-18 19:00:00",
+        "end": "2027-01-18 20:00:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5588,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-23 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 558800010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94047,
+        "short_reference": "x3t2eni",
+        "reference": "3400",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:21:02.0000000",
+        "updated_at": "2026-12-10T12:24:51.0000000",
+        "title": "Avlogga",
+        "slug": "avlogga",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75877,
+            "language_id": 1,
+            "summary": "Sliter du med å legge fra deg telefonen? Ta grep på en enkel måte! Kom på biblioteket på mandagskveldene og finn på noe annet å gjøre. Du kan ta med deg noe å drive med, låne en bok å lese i, et spill å spille eller et ark å fargelegge. Kom alene eller med noen.\n\nDet blir enkel servering og dempet musikk.\n\nVelkommen!",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231065,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220415.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1414,
+            "height": 2000,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231069,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220419.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1920,
+            "height": 1080,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5588/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5588/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:22:01",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005566,
+      "partner_id": 155,
+      "renter_id": 115,
+      "event_id": 5566,
+      "order_id": 3379,
+      "type": "MØT",
+      "type_text": "Møte",
+      "type_id": 21,
+      "visibility": "hidden",
+      "ticket_sale_type": "closed",
+      "ticket_sale_type_id": 2,
+      "production_reference": "3379",
+      "title": "Fagforbundet møte",
+      "begin": "2027-01-19 16:30:00",
+      "end": "2027-01-19 18:30:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 115
+      },
+      "location": {
+        "id": 2,
+        "name": "KOMMUNESTYRESAL",
+        "begin": "2027-01-19 16:30:00",
+        "end": "2027-01-19 18:30:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5566,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-24 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 556600010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": null,
+      "purchase_url": "https://checkout.ebillett.no/155/events/5566/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5566/purchase?kanal=dxf",
+      "timestamp": "2026-11-19 14:24:57",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
+    },
+    {
+      "id": 1550000005568,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5568,
+      "order_id": 3381,
+      "type": "14",
+      "type_text": "Filmvisning",
+      "type_id": 41,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3381",
+      "title": "Bok og film",
+      "begin": "2027-01-21 12:00:00",
+      "end": "2027-01-21 14:30:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 1,
+        "name": "FYRVERKERISALEN",
+        "begin": "2027-01-21 11:00:00",
+        "end": "2027-01-21 14:30:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5568,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-04-26 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 0,
+          "reserved": 0,
+          "available": 0,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 556800010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94071,
+        "short_reference": "j6zdt2",
+        "reference": "3381",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T14:23:42.0000000",
+        "updated_at": "2026-12-11T09:12:06.0000000",
+        "title": "Bok og film",
+        "slug": "bok-og-film",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75896,
+            "language_id": 1,
+            "summary": "Mange bøker blir til film. I Bok og film forteller vi først om ei bok, og så viser vi filmen basert på boka etterpå. \nTa kontakt med biblioteket for å få vite hvilken film vi viser.\nVi serverer kaffe, te og twist.",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231172,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220535.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1587,
+            "height": 2244,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231178,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220541.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1080,
+            "height": 1080,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5568/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5568/purchase?kanal=dxf",
+      "timestamp": "2026-12-11 09:03:14",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
