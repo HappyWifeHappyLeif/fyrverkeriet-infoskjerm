@@ -558,8 +558,8 @@
       "ticket_sale_type_id": 1,
       "production_reference": "3400",
       "title": "Avlogga",
-      "begin": "2027-01-04 19:00:00",
-      "end": "2027-01-04 20:00:00",
+      "begin": "2027-01-04 18:00:00",
+      "end": "2027-01-04 19:00:00",
       "duration_trailers": 0,
       "duration_commercials": 0,
       "renter": {
@@ -568,8 +568,8 @@
       "location": {
         "id": 11,
         "name": "FYRVERKERIET BIBLIOTEK",
-        "begin": "2027-01-04 19:00:00",
-        "end": "2027-01-04 20:00:00"
+        "begin": "2027-01-04 18:00:00",
+        "end": "2027-01-04 19:00:00"
       },
       "highlight": null,
       "ticket_sales": [
@@ -653,7 +653,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5586/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5586/purchase?kanal=dxf",
-      "timestamp": "2026-12-10 12:22:01",
+      "timestamp": "2026-12-16 12:40:14",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -914,8 +914,8 @@
       "ticket_sale_type_id": 1,
       "production_reference": "3400",
       "title": "Avlogga",
-      "begin": "2027-01-11 19:00:00",
-      "end": "2027-01-11 20:00:00",
+      "begin": "2027-01-11 18:00:00",
+      "end": "2027-01-11 19:00:00",
       "duration_trailers": 0,
       "duration_commercials": 0,
       "renter": {
@@ -924,8 +924,8 @@
       "location": {
         "id": 11,
         "name": "FYRVERKERIET BIBLIOTEK",
-        "begin": "2027-01-11 19:00:00",
-        "end": "2027-01-11 20:00:00"
+        "begin": "2027-01-11 18:00:00",
+        "end": "2027-01-11 19:00:00"
       },
       "highlight": null,
       "ticket_sales": [
@@ -1009,7 +1009,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5587/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5587/purchase?kanal=dxf",
-      "timestamp": "2026-12-10 12:22:01",
+      "timestamp": "2026-12-16 12:40:35",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -1322,8 +1322,8 @@
       "ticket_sale_type_id": 1,
       "production_reference": "3400",
       "title": "Avlogga",
-      "begin": "2027-01-18 19:00:00",
-      "end": "2027-01-18 20:00:00",
+      "begin": "2027-01-18 18:00:00",
+      "end": "2027-01-18 19:00:00",
       "duration_trailers": 0,
       "duration_commercials": 0,
       "renter": {
@@ -1332,8 +1332,8 @@
       "location": {
         "id": 11,
         "name": "FYRVERKERIET BIBLIOTEK",
-        "begin": "2027-01-18 19:00:00",
-        "end": "2027-01-18 20:00:00"
+        "begin": "2027-01-18 18:00:00",
+        "end": "2027-01-18 19:00:00"
       },
       "highlight": null,
       "ticket_sales": [
@@ -1417,7 +1417,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5588/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5588/purchase?kanal=dxf",
-      "timestamp": "2026-12-10 12:22:01",
+      "timestamp": "2026-12-16 12:40:52",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
@@ -1615,8 +1615,8 @@
       "ticket_sale_type_id": 1,
       "production_reference": "3400",
       "title": "Avlogga",
-      "begin": "2027-01-25 19:00:00",
-      "end": "2027-01-25 20:00:00",
+      "begin": "2027-01-25 18:00:00",
+      "end": "2027-01-25 19:00:00",
       "duration_trailers": 0,
       "duration_commercials": 0,
       "renter": {
@@ -1625,8 +1625,8 @@
       "location": {
         "id": 11,
         "name": "FYRVERKERIET BIBLIOTEK",
-        "begin": "2027-01-25 19:00:00",
-        "end": "2027-01-25 20:00:00"
+        "begin": "2027-01-25 18:00:00",
+        "end": "2027-01-25 19:00:00"
       },
       "highlight": null,
       "ticket_sales": [
@@ -1710,7 +1710,7 @@
       },
       "purchase_url": "https://checkout.ebillett.no/155/events/5589/purchase?kanal=dxf",
       "purchase_url_always": "https://checkout.ebillett.no/155/events/5589/purchase?kanal=dxf",
-      "timestamp": "2026-12-10 12:22:01",
+      "timestamp": "2026-12-16 12:41:14",
       "advertisement_flags": [],
       "advertisement_flags_view": [],
       "event_tags": [],
