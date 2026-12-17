@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total": 73,
+    "total": 72,
     "page_size": "20",
     "page_number": 1,
     "pages": 4,
@@ -10,69 +10,6 @@
     "to": 20
   },
   "data": [
-    {
-      "id": 1550000005094,
-      "partner_id": 155,
-      "renter_id": 76,
-      "event_id": 5094,
-      "order_id": 3030,
-      "type": "MØT",
-      "type_text": "Møte",
-      "type_id": 21,
-      "visibility": "hidden",
-      "ticket_sale_type": "closed",
-      "ticket_sale_type_id": 2,
-      "production_reference": "3030",
-      "title": "Kommunestyremøte",
-      "begin": "2026-12-17 09:00:00",
-      "end": "2026-12-17 15:00:00",
-      "duration_trailers": 0,
-      "duration_commercials": 0,
-      "renter": {
-        "id": 76
-      },
-      "location": {
-        "id": 2,
-        "name": "KOMMUNESTYRESAL",
-        "begin": "2026-12-17 08:00:00",
-        "end": "2026-12-17 16:00:00"
-      },
-      "highlight": null,
-      "ticket_sales": [
-        {
-          "id": 5094,
-          "active": true,
-          "begin": null,
-          "end": null,
-          "begin_web": "2024-03-22 00:00:00",
-          "end_web": null,
-          "web": false,
-          "sold": 0,
-          "capacity": 100,
-          "reserved": 0,
-          "available": 100,
-          "tickets": null,
-          "price_categories": [
-            {
-              "id": 509400010,
-              "price_category_definition_id": 10,
-              "name": "K.husFRI",
-              "price": 0
-            }
-          ]
-        }
-      ],
-      "ticket_sales_enabled": true,
-      "ticket_sales_active": true,
-      "production": null,
-      "purchase_url": "https://checkout.ebillett.no/155/events/5094/purchase?kanal=dxf",
-      "purchase_url_always": "https://checkout.ebillett.no/155/events/5094/purchase?kanal=dxf",
-      "timestamp": "2025-11-06 11:27:52",
-      "advertisement_flags": [],
-      "advertisement_flags_view": [],
-      "event_tags": [],
-      "note": "Reservert 28. oktober 2025 - Torhild\n\nBestilt av Tom Erik Støen Østli"
-    },
     {
       "id": 1550000005527,
       "partner_id": 155,
@@ -1841,6 +1778,121 @@
       "advertisement_flags_view": [],
       "event_tags": [],
       "note": "<p>Benedikte 17/9: Opprigg og sceneprøver fra og med tirsdag 26. Januar til og med fredag 29. Januar, og forestillinger 30. Og 31. januar.</p>\n<p> </p>"
+    },
+    {
+      "id": 1550000005617,
+      "partner_id": 155,
+      "renter_id": 37,
+      "event_id": 5617,
+      "order_id": 3401,
+      "type": "LIT",
+      "type_text": "Litteraturarr.",
+      "type_id": 20,
+      "visibility": "visible",
+      "ticket_sale_type": "open",
+      "ticket_sale_type_id": 1,
+      "production_reference": "3401",
+      "title": "Litterært kvarter",
+      "begin": "2027-01-28 12:00:00",
+      "end": "2027-01-28 12:15:00",
+      "duration_trailers": 0,
+      "duration_commercials": 0,
+      "renter": {
+        "id": 37
+      },
+      "location": {
+        "id": 11,
+        "name": "FYRVERKERIET BIBLIOTEK",
+        "begin": "2027-01-28 12:00:00",
+        "end": "2027-01-28 12:15:00"
+      },
+      "highlight": null,
+      "ticket_sales": [
+        {
+          "id": 5617,
+          "active": true,
+          "begin": null,
+          "end": null,
+          "begin_web": "2024-05-03 00:00:00",
+          "end_web": null,
+          "web": false,
+          "sold": 0,
+          "capacity": 80,
+          "reserved": 0,
+          "available": 80,
+          "tickets": null,
+          "price_categories": [
+            {
+              "id": 561700010,
+              "price_category_definition_id": 10,
+              "name": "K.husFRI",
+              "price": 0
+            }
+          ]
+        }
+      ],
+      "ticket_sales_enabled": true,
+      "ticket_sales_active": true,
+      "production": {
+        "id": 94050,
+        "short_reference": "wy56rz",
+        "reference": "3401",
+        "tags": null,
+        "parent_id": null,
+        "parent_reference": null,
+        "created_at": "2026-12-10T12:35:19.0000000",
+        "updated_at": "2026-12-10T12:38:19.0000000",
+        "title": "Litterært kvarter",
+        "slug": "litteraert-kvarter",
+        "title_original": null,
+        "language_iso": null,
+        "subtitle_iso": null,
+        "contents": [
+          {
+            "id": 75880,
+            "language_id": 1,
+            "summary": "Hver torsdag fra januar og ut april presenterer vi ei bok. Boka kan være ny eller gammel, norsk eller utenlandsk, og av forskjellige sjangre.\n\nLitterært kvarter er en hyggelig møteplass der du får servert kaffe, te og twist.",
+            "body": null
+          }
+        ],
+        "assets": [
+          {
+            "id": 231074,
+            "type_id": 1,
+            "type": "poster",
+            "url": "https://mff.dx.no/220426.jpg",
+            "sort_number": 9999,
+            "extension": "jpg",
+            "width": 1587,
+            "height": 2244,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          },
+          {
+            "id": 231078,
+            "type_id": 2,
+            "type": "image",
+            "url": "https://mff.dx.no/220430.png",
+            "sort_number": 9999,
+            "extension": "png",
+            "width": 3375,
+            "height": 3375,
+            "focal_point_z": null,
+            "focal_point_y": null,
+            "focal_point_x": null,
+            "tags": []
+          }
+        ]
+      },
+      "purchase_url": "https://checkout.ebillett.no/155/events/5617/purchase?kanal=dxf",
+      "purchase_url_always": "https://checkout.ebillett.no/155/events/5617/purchase?kanal=dxf",
+      "timestamp": "2026-12-10 12:38:30",
+      "advertisement_flags": [],
+      "advertisement_flags_view": [],
+      "event_tags": [],
+      "note": ""
     }
   ]
 }
